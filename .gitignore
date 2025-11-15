@@ -1,0 +1,71 @@
+# Node modules
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+jspm_packages/
+
+# Typescript
+*.tsbuildinfo
+
+# Dist / build outputs
+dist/
+build/
+out/
+lib/
+coverage/
+.nyc_output/
+
+# Next.js / Vercel / Gatsby / Nuxt / Parcel / Astro
+.next/
+.vercel/
+.cache/
+.cache-loader/
+.parcel-cache/
+.nuxt/
+.public/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.tgz
+*.gz
+*.zip
+*.tar
+*.log.*
+.eslintcache
+.history
+
+# Optional: lockfiles (uncomment if you don't want to commit lockfiles)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
